@@ -21,7 +21,7 @@ fixed  (1): count-letters
 broken (0): -
 ```
 
-- No dependencies: Python standard library only, Python 3.9+
+- No dependencies: Python standard library only, Python 3.10+
 - Deterministic checks: exact, contains, any_of, not_contains, regex, number (with tolerance), JSON (keys, values, length), line count, length limits, and `all` / `any` combinations
 - `<think>…</think>` reasoning is stripped before checking (turn off with `--keep-reasoning`)
 - `--repeat N` to measure consistency at non-zero temperature, `-j N` for parallel requests
