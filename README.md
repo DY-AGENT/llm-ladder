@@ -1,5 +1,9 @@
 # llm-ladder
 
+[![tests](https://github.com/DY-AGENT/llm-ladder/actions/workflows/test.yml/badge.svg)](https://github.com/DY-AGENT/llm-ladder/actions/workflows/test.yml)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **Know whether your new quant, prompt, fine-tune or llama.cpp build made your model better or worse, with tests you write yourself.**
 
 Public benchmarks don't tell you whether a model handles *your* tasks. `llm-ladder` runs a file of your own tasks against any OpenAI-compatible chat endpoint (llama.cpp `llama-server`, Ollama, vLLM, LM Studio, a cloud API), checks every answer with a deterministic rule (no judge model), saves the run, and tells you what got fixed or broken since last time.
